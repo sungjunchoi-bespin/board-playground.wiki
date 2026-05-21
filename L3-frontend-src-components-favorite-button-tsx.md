@@ -1,7 +1,5 @@
 # 🔬 frontend/src/components/favorite-button.tsx
 
-## 🔬 frontend/src/components/favorite-button.tsx
-
 > Section: RealWorld Conduit 클론 · Level: L3 · Code
 > 📂 경로: `frontend/src/components/favorite-button.tsx`
 > 리뷰 기준: #6 설계, #7 기능성, #10 오류 처리, #14 코딩 표준

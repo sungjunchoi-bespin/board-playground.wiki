@@ -1,7 +1,5 @@
 # 🔬 frontend/src/api/auth.ts
 
-## 🔬 frontend/src/api/auth.ts
-
 > Section: RealWorld Conduit 클론 · Level: L3 · Code
 > 📂 경로: `frontend/src/api/auth.ts`
 > 리뷰 기준: #6 설계, #11 보안

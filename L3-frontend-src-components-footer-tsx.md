@@ -1,7 +1,5 @@
 # 🔬 frontend/src/components/footer.tsx
 
-## 🔬 frontend/src/components/footer.tsx
-
 > Section: RealWorld Conduit 클론 · Level: L3 · Code
 > 📂 경로: `frontend/src/components/footer.tsx`
 > 리뷰 기준: #14 코딩 표준

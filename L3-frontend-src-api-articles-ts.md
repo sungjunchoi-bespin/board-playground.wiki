@@ -1,7 +1,5 @@
 # 🔬 frontend/src/api/articles.ts
 
-## 🔬 frontend/src/api/articles.ts
-
 > Section: RealWorld Conduit 클론 · Level: L3 · Code
 > 📂 경로: `frontend/src/api/articles.ts`
 > 리뷰 기준: #6 설계, #7 기능성, #9 네이밍

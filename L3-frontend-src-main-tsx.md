@@ -1,7 +1,5 @@
 # 🔬 frontend/src/main.tsx
 
-## 🔬 frontend/src/main.tsx
-
 > Section: RealWorld Conduit 클론 · Level: L3 · Code
 > 📂 경로: `frontend/src/main.tsx`
 > 리뷰 기준: #6 설계, #14 코딩 표준

@@ -1,7 +1,5 @@
 # 🔬 frontend/src/types/css-modules.d.ts
 
-## 🔬 frontend/src/types/css-modules.d.ts
-
 > Section: RealWorld Conduit 클론 · Level: L3 · Code
 > 📂 경로: `frontend/src/types/css-modules.d.ts`
 > 리뷰 기준: #14 코딩 표준, #15 주석·문서화

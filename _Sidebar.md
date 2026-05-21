@@ -1,42 +1,45 @@
 **🏗️ Architecture**
-- [[L1-board-playground|전체 구조]]
+
+- [board-playground (frontend) 전체 구조](L1-board-playground)
 
 **📦 Modules (L2)**
-- [[L2-frontend-src|frontend/src]]
-- [[L2-frontend-src-api|frontend/src/api]]
-- [[L2-frontend-src-components|frontend/src/components]]
-- [[L2-frontend-src-components-state|frontend/src/components/state]]
-- [[L2-frontend-src-hooks|frontend/src/hooks]]
-- [[L2-frontend-src-pages|frontend/src/pages]]
-- [[L2-frontend-src-types|frontend/src/types]]
-- [[L2-frontend-src-utils|frontend/src/utils]]
+
+- [frontend/src](L2-frontend-src)
+- [frontend/src/api](L2-frontend-src-api)
+- [frontend/src/components](L2-frontend-src-components)
+- [frontend/src/components/state](L2-frontend-src-components-state)
+- [frontend/src/hooks](L2-frontend-src-hooks)
+- [frontend/src/pages](L2-frontend-src-pages)
+- [frontend/src/types](L2-frontend-src-types)
+- [frontend/src/utils](L2-frontend-src-utils)
 
 **🔬 Code (L3)**
-- [[L3-frontend-src-main-tsx|main.tsx]]
-- [[L3-frontend-src-app-tsx|app.tsx]]
-- [[L3-frontend-src-constants-ts|constants.ts]]
-- [[L3-frontend-src-api-client-ts|client.ts]]
-- [[L3-frontend-src-api-articles-ts|articles.ts]]
-- [[L3-frontend-src-api-auth-ts|auth.ts]]
-- [[L3-frontend-src-api-comments-ts|comments.ts]]
-- [[L3-frontend-src-api-profiles-ts|profiles.ts]]
-- [[L3-frontend-src-api-tags-ts|tags.ts]]
-- [[L3-frontend-src-hooks-use-auth-ts|use-auth.ts]]
-- [[L3-frontend-src-components-header-tsx|header.tsx]]
-- [[L3-frontend-src-components-footer-tsx|footer.tsx]]
-- [[L3-frontend-src-components-article-preview-tsx|article-preview.tsx]]
-- [[L3-frontend-src-components-favorite-button-tsx|favorite-button.tsx]]
-- [[L3-frontend-src-components-pagination-tsx|pagination.tsx]]
-- [[L3-frontend-src-components-state-empty-state-tsx|empty-state.tsx]]
-- [[L3-frontend-src-components-state-error-state-tsx|error-state.tsx]]
-- [[L3-frontend-src-components-state-loading-state-tsx|loading-state.tsx]]
-- [[L3-frontend-src-pages-home-page-tsx|home-page.tsx]]
-- [[L3-frontend-src-pages-login-page-tsx|login-page.tsx]]
-- [[L3-frontend-src-pages-register-page-tsx|register-page.tsx]]
-- [[L3-frontend-src-pages-settings-page-tsx|settings-page.tsx]]
-- [[L3-frontend-src-pages-editor-page-tsx|editor-page.tsx]]
-- [[L3-frontend-src-pages-article-page-tsx|article-page.tsx]]
-- [[L3-frontend-src-pages-profile-page-tsx|profile-page.tsx]]
-- [[L3-frontend-src-types-css-modules-d-ts|css-modules.d.ts]]
-- [[L3-frontend-src-utils-date-ts|date.ts]]
-- [[L3-frontend-src-utils-errors-ts|errors.ts]]
+
+- [main.tsx](L3-frontend-src-main-tsx)
+- [app.tsx](L3-frontend-src-app-tsx)
+- [constants.ts](L3-frontend-src-constants-ts)
+- [client.ts](L3-frontend-src-api-client-ts)
+- [articles.ts](L3-frontend-src-api-articles-ts)
+- [auth.ts](L3-frontend-src-api-auth-ts)
+- [comments.ts](L3-frontend-src-api-comments-ts)
+- [profiles.ts](L3-frontend-src-api-profiles-ts)
+- [tags.ts](L3-frontend-src-api-tags-ts)
+- [use-auth.ts](L3-frontend-src-hooks-use-auth-ts)
+- [header.tsx](L3-frontend-src-components-header-tsx)
+- [footer.tsx](L3-frontend-src-components-footer-tsx)
+- [article-preview.tsx](L3-frontend-src-components-article-preview-tsx)
+- [favorite-button.tsx](L3-frontend-src-components-favorite-button-tsx)
+- [pagination.tsx](L3-frontend-src-components-pagination-tsx)
+- [empty-state.tsx](L3-frontend-src-components-state-empty-state-tsx)
+- [error-state.tsx](L3-frontend-src-components-state-error-state-tsx)
+- [loading-state.tsx](L3-frontend-src-components-state-loading-state-tsx)
+- [home-page.tsx](L3-frontend-src-pages-home-page-tsx)
+- [login-page.tsx](L3-frontend-src-pages-login-page-tsx)
+- [register-page.tsx](L3-frontend-src-pages-register-page-tsx)
+- [settings-page.tsx](L3-frontend-src-pages-settings-page-tsx)
+- [editor-page.tsx](L3-frontend-src-pages-editor-page-tsx)
+- [article-page.tsx](L3-frontend-src-pages-article-page-tsx)
+- [profile-page.tsx](L3-frontend-src-pages-profile-page-tsx)
+- [css-modules.d.ts](L3-frontend-src-types-css-modules-d-ts)
+- [date.ts](L3-frontend-src-utils-date-ts)
+- [errors.ts](L3-frontend-src-utils-errors-ts)

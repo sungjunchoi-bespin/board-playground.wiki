@@ -1,7 +1,5 @@
 # 🔬 frontend/src/constants.ts
 
-## 🔬 frontend/src/constants.ts
-
 > Section: RealWorld Conduit 클론 · Level: L3 · Code
 > 📂 경로: `frontend/src/constants.ts`
 > 리뷰 기준: #9 네이밍, #14 코딩 표준

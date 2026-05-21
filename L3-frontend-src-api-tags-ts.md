@@ -1,7 +1,5 @@
 # 🔬 frontend/src/api/tags.ts
 
-## 🔬 frontend/src/api/tags.ts
-
 > Section: RealWorld Conduit 클론 · Level: L3 · Code
 > 📂 경로: `frontend/src/api/tags.ts`
 > 리뷰 기준: #6 설계, #9 네이밍

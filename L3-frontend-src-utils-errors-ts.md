@@ -1,7 +1,5 @@
 # 🔬 frontend/src/utils/errors.ts
 
-## 🔬 frontend/src/utils/errors.ts
-
 > Section: RealWorld Conduit 클론 · Level: L3 · Code
 > 📂 경로: `frontend/src/utils/errors.ts`
 > 리뷰 기준: #9 네이밍, #10 오류 처리, #14 코딩 표준

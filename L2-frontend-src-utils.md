@@ -1,7 +1,5 @@
 # 📦 frontend/src/utils
 
-## 📦 frontend/src/utils
-
 > Section: RealWorld Conduit 클론 · Level: L2 · Modules
 > 📂 경로: `frontend/src/utils`
 > 리뷰 기준: #6 설계 검토, #9 네이밍, #10 오류 처리

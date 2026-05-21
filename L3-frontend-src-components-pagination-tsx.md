@@ -1,7 +1,5 @@
 # 🔬 frontend/src/components/pagination.tsx
 
-## 🔬 frontend/src/components/pagination.tsx
-
 > Section: RealWorld Conduit 클론 · Level: L3 · Code
 > 📂 경로: `frontend/src/components/pagination.tsx`
 > 리뷰 기준: #6 설계, #9 네이밍, #14 코딩 표준

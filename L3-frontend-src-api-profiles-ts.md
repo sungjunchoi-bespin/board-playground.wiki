@@ -1,7 +1,5 @@
 # 🔬 frontend/src/api/profiles.ts
 
-## 🔬 frontend/src/api/profiles.ts
-
 > Section: RealWorld Conduit 클론 · Level: L3 · Code
 > 📂 경로: `frontend/src/api/profiles.ts`
 > 리뷰 기준: #6 설계, #9 네이밍

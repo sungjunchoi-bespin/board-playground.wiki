@@ -1,7 +1,5 @@
 # 📦 frontend/src/components
 
-## 📦 frontend/src/components
-
 > Section: RealWorld Conduit 클론 · Level: L2 · Modules
 > 📂 경로: `frontend/src/components`
 > 리뷰 기준: #6 설계 검토, #8 복잡성, #9 네이밍

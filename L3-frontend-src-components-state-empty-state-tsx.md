@@ -1,7 +1,5 @@
 # 🔬 frontend/src/components/state/empty-state.tsx
 
-## 🔬 frontend/src/components/state/empty-state.tsx
-
 > Section: RealWorld Conduit 클론 · Level: L3 · Code
 > 📂 경로: `frontend/src/components/state/empty-state.tsx`
 > 리뷰 기준: #6 설계, #9 네이밍

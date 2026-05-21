@@ -1,7 +1,5 @@
 # 🏗️ board-playground (frontend) 전체 구조
 
-## 🏗️ board-playground (frontend) 전체 구조
-
 > Section: RealWorld Conduit 클론 · Level: L1 · Architecture
 > 리뷰 기준: #4 PR 설명, #6 설계 검토
 > 📌 v1 · 2026-05-20

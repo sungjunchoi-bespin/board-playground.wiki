@@ -1,7 +1,5 @@
 # 🔬 frontend/src/components/state/loading-state.tsx
 
-## 🔬 frontend/src/components/state/loading-state.tsx
-
 > Section: RealWorld Conduit 클론 · Level: L3 · Code
 > 📂 경로: `frontend/src/components/state/loading-state.tsx`
 > 리뷰 기준: #14 코딩 표준

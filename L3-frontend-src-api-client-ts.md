@@ -1,7 +1,5 @@
 # 🔬 frontend/src/api/client.ts
 
-## 🔬 frontend/src/api/client.ts
-
 > Section: RealWorld Conduit 클론 · Level: L3 · Code
 > 📂 경로: `frontend/src/api/client.ts`
 > 리뷰 기준: #6 설계, #10 오류 처리, #11 보안

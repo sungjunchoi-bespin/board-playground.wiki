@@ -1,7 +1,5 @@
 # 🔬 frontend/src/app.tsx
 
-## 🔬 frontend/src/app.tsx
-
 > Section: RealWorld Conduit 클론 · Level: L3 · Code
 > 📂 경로: `frontend/src/app.tsx`
 > 리뷰 기준: #4 PR 설명, #6 설계, #9 네이밍

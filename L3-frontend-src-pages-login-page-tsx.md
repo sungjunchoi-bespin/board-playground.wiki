@@ -1,7 +1,5 @@
 # 🔬 frontend/src/pages/login-page.tsx
 
-## 🔬 frontend/src/pages/login-page.tsx
-
 > Section: RealWorld Conduit 클론 · Level: L3 · Code
 > 📂 경로: `frontend/src/pages/login-page.tsx`
 > 리뷰 기준: #7 기능성, #10 오류 처리, #11 보안

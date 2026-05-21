@@ -1,7 +1,5 @@
 # 🔬 frontend/src/utils/date.ts
 
-## 🔬 frontend/src/utils/date.ts
-
 > Section: RealWorld Conduit 클론 · Level: L3 · Code
 > 📂 경로: `frontend/src/utils/date.ts`
 > 리뷰 기준: #9 네이밍, #14 코딩 표준

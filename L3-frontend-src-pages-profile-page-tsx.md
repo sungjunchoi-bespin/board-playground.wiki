@@ -1,7 +1,5 @@
 # 🔬 frontend/src/pages/profile-page.tsx
 
-## 🔬 frontend/src/pages/profile-page.tsx
-
 > Section: RealWorld Conduit 클론 · Level: L3 · Code
 > 📂 경로: `frontend/src/pages/profile-page.tsx`
 > 리뷰 기준: #6 설계, #7 기능성, #8 복잡성, #10 오류 처리

@@ -1,7 +1,5 @@
 # 🔬 frontend/src/components/state/error-state.tsx
 
-## 🔬 frontend/src/components/state/error-state.tsx
-
 > Section: RealWorld Conduit 클론 · Level: L3 · Code
 > 📂 경로: `frontend/src/components/state/error-state.tsx`
 > 리뷰 기준: #10 오류 처리, #14 코딩 표준

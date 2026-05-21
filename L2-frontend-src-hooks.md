@@ -1,7 +1,5 @@
 # 📦 frontend/src/hooks
 
-## 📦 frontend/src/hooks
-
 > Section: RealWorld Conduit 클론 · Level: L2 · Modules
 > 📂 경로: `frontend/src/hooks`
 > 리뷰 기준: #6 설계 검토, #8 복잡성, #9 네이밍

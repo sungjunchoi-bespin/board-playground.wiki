@@ -1,7 +1,5 @@
 # 📦 frontend/src/pages
 
-## 📦 frontend/src/pages
-
 > Section: RealWorld Conduit 클론 · Level: L2 · Modules
 > 📂 경로: `frontend/src/pages`
 > 리뷰 기준: #6 설계 검토, #8 복잡성, #9 네이밍

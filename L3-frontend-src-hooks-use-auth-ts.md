@@ -1,7 +1,5 @@
 # 🔬 frontend/src/hooks/use-auth.ts
 
-## 🔬 frontend/src/hooks/use-auth.ts
-
 > Section: RealWorld Conduit 클론 · Level: L3 · Code
 > 📂 경로: `frontend/src/hooks/use-auth.ts`
 > 리뷰 기준: #6 설계, #8 복잡성, #11 보안
